@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WebMVC\\layout\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|d:\\webmvc\\layout\\controllers\\adminhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|solutionrelative:controllers\\adminhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|d:\\webmvc\\layout\\views\\shared\\_adminfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|solutionrelative:views\\shared\\_adminfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|d:\\webmvc\\layout\\views\\shared\\_adminsidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|solutionrelative:views\\shared\\_adminsidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|d:\\webmvc\\layout\\views\\shared\\_adminnavbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|solutionrelative:views\\shared\\_adminnavbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|d:\\webmvc\\layout\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|solutionrelative:views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|d:\\webmvc\\layout\\views\\adminhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A546183E-42D1-4B19-93CD-075B39DE17F9}|layout.csproj|solutionrelative:views\\adminhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminHomeController.cs",
+              "DocumentMoniker": "D:\\WebMVC\\layout\\Controllers\\AdminHomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminHomeController.cs",
+              "ToolTip": "D:\\WebMVC\\layout\\Controllers\\AdminHomeController.cs",
+              "RelativeToolTip": "Controllers\\AdminHomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:05:36.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_AdminFooter.cshtml",
+              "DocumentMoniker": "D:\\WebMVC\\layout\\Views\\Shared\\_AdminFooter.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminFooter.cshtml",
+              "ToolTip": "D:\\WebMVC\\layout\\Views\\Shared\\_AdminFooter.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AdminFooter.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:04:56.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_AdminSidebar.cshtml",
+              "DocumentMoniker": "D:\\WebMVC\\layout\\Views\\Shared\\_AdminSidebar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminSidebar.cshtml",
+              "ToolTip": "D:\\WebMVC\\layout\\Views\\Shared\\_AdminSidebar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AdminSidebar.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:04:24.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_AdminNavbar.cshtml",
+              "DocumentMoniker": "D:\\WebMVC\\layout\\Views\\Shared\\_AdminNavbar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminNavbar.cshtml",
+              "ToolTip": "D:\\WebMVC\\layout\\Views\\Shared\\_AdminNavbar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AdminNavbar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:03:57.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_layoutAdmin.cshtml",
+              "DocumentMoniker": "D:\\WebMVC\\layout\\Views\\Shared\\_layoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_layoutAdmin.cshtml",
+              "ToolTip": "D:\\WebMVC\\layout\\Views\\Shared\\_layoutAdmin.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_layoutAdmin.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:03:14.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WebMVC\\layout\\Views\\AdminHome\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\AdminHome\\Index.cshtml",
+              "ToolTip": "D:\\WebMVC\\layout\\Views\\AdminHome\\Index.cshtml",
+              "RelativeToolTip": "Views\\AdminHome\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAkwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:02:06.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
